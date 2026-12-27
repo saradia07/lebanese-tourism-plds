@@ -1,0 +1,6 @@
+﻿track_id,sentiment,sentiment_score,entities
+reel_01,positive,0.95,"[{""text"": ""اللقلوق"", ""type"": ""LOC""}, {""text"": ""Le Massif de Laqlouq"", ""type"": ""ORG""}, {""text"": ""سنونو"", ""type"": ""ORG""}, {""text"": ""اللقلوق"", ""type"": ""LOC""}]"
+reel_03,positive,0.95,"[{""text"": ""لبنان"", ""type"": ""LOC""}, {""text"": ""نهرايا"", ""type"": ""LOC""}, {""text"": ""جسر القاضي"", ""type"": ""LOC""}]"
+reel_04,positive,0.85,"[{""text"": ""رشيا"", ""type"": ""LOC""}, {""text"": ""الاستقلال"", ""type"": ""LOC""}, {""text"": ""رشيا الوادي"", ""type"": ""LOC""}, {""text"": ""الانتداب الفرنسي"", ""type"": ""ORG""}, {""text"": ""رياض بك الصلح"", ""type"": ""PER""}, {""text"": ""شارل ديغول"", ""type"": ""PER""}]"
+reel_05,positive,0.98,"[{""text"": ""كفرمطة"", ""type"": ""LOC""}, {""text"": ""أوسو ليه شاليه"", ""type"": ""ORG""}]"
+reel_08,positive,0.95,"[{""text"": ""جسر جب جنين"", ""type"": ""LOC""}, {""text"": ""لبنان"", ""type"": ""LOC""}, {""text"": ""مكسر الدني"", ""type"": ""ORG""}, {""text"": ""جب جنين"", ""type"": ""LOC""}, {""text"": ""البقع"", ""type"": ""LOC""}, {""text"": ""ميت برغر"", ""type"": ""ORG""}, {""text"": ""أوروبا"", ""type"": ""LOC""}, {""text"": ""اللبنان"", ""type"": ""LOC""}]"
