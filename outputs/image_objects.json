@@ -1,0 +1,830 @@
+[
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.35 AM.jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "house",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 677,
+                        "y_min": 477,
+                        "x_max": 880,
+                        "y_max": 639
+                    },
+                    "color": "beige",
+                    "size": "medium",
+                    "position": "right"
+                },
+                {
+                    "label": "cobblestone pathway",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 462,
+                        "y_min": 606,
+                        "x_max": 997,
+                        "y_max": 997
+                    },
+                    "color": "brown",
+                    "size": "large",
+                    "position": "right"
+                },
+                {
+                    "label": "mountain",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 273,
+                        "x_max": 932,
+                        "y_max": 612
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "left"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.36 AM (1).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "blue door",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 269,
+                        "y_min": 632,
+                        "x_max": 346,
+                        "y_max": 913
+                    },
+                    "color": "blue",
+                    "size": "medium",
+                    "position": "center"
+                },
+                {
+                    "label": "wooden door",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 28,
+                        "y_min": 612,
+                        "x_max": 182,
+                        "y_max": 996
+                    },
+                    "color": "brown",
+                    "size": "large",
+                    "position": "left"
+                },
+                {
+                    "label": "roof tiles",
+                    "confidence": 0.92,
+                    "bounding_box": {
+                        "x_min": 780,
+                        "y_min": 0,
+                        "x_max": 988,
+                        "y_max": 579
+                    },
+                    "color": "red",
+                    "size": "large",
+                    "position": "right"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.36 AM (2).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "cable car",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 395,
+                        "y_min": 322,
+                        "x_max": 634,
+                        "y_max": 574
+                    },
+                    "color": "white",
+                    "size": "medium",
+                    "position": "center"
+                },
+                {
+                    "label": "cable car structure",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 236,
+                        "y_min": 0,
+                        "x_max": 1000,
+                        "y_max": 599
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "vegetation",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 454,
+                        "x_max": 1000,
+                        "y_max": 1000
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.36 AM (3).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "building",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 0,
+                        "x_max": 515,
+                        "y_max": 801
+                    },
+                    "color": "beige",
+                    "size": "large",
+                    "position": "left"
+                },
+                {
+                    "label": "building",
+                    "confidence": 0.94,
+                    "bounding_box": {
+                        "x_min": 692,
+                        "y_min": 195,
+                        "x_max": 1000,
+                        "y_max": 794
+                    },
+                    "color": "beige",
+                    "size": "large",
+                    "position": "right"
+                },
+                {
+                    "label": "pedestrian",
+                    "confidence": 0.88,
+                    "bounding_box": {
+                        "x_min": 539,
+                        "y_min": 641,
+                        "x_max": 583,
+                        "y_max": 737
+                    },
+                    "color": "white",
+                    "size": "small",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.36 AM (4).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "skyscraper",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 92,
+                        "x_max": 257,
+                        "y_max": 709
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "left"
+                },
+                {
+                    "label": "skyscraper",
+                    "confidence": 0.99,
+                    "bounding_box": {
+                        "x_min": 328,
+                        "y_min": 0,
+                        "x_max": 627,
+                        "y_max": 718
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "building",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 734,
+                        "y_min": 378,
+                        "x_max": 997,
+                        "y_max": 730
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "right"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.36 AM.jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "yacht",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 257,
+                        "y_min": 605,
+                        "x_max": 692,
+                        "y_max": 722
+                    },
+                    "color": "white",
+                    "size": "medium",
+                    "position": "center"
+                },
+                {
+                    "label": "jet ski",
+                    "confidence": 0.88,
+                    "bounding_box": {
+                        "x_min": 25,
+                        "y_min": 595,
+                        "x_max": 162,
+                        "y_max": 627
+                    },
+                    "color": "white",
+                    "size": "small",
+                    "position": "left"
+                },
+                {
+                    "label": "jet ski",
+                    "confidence": 0.88,
+                    "bounding_box": {
+                        "x_min": 649,
+                        "y_min": 607,
+                        "x_max": 951,
+                        "y_max": 643
+                    },
+                    "color": "white",
+                    "size": "small",
+                    "position": "right"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM (1).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "Christmas tree",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 415,
+                        "y_min": 281,
+                        "x_max": 966,
+                        "y_max": 1000
+                    },
+                    "color": "gold",
+                    "size": "large",
+                    "position": "right"
+                },
+                {
+                    "label": "Mosque",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 257,
+                        "x_max": 491,
+                        "y_max": 883
+                    },
+                    "color": "beige",
+                    "size": "large",
+                    "position": "left"
+                },
+                {
+                    "label": "bus",
+                    "confidence": 0.88,
+                    "bounding_box": {
+                        "x_min": 213,
+                        "y_min": 857,
+                        "x_max": 427,
+                        "y_max": 922
+                    },
+                    "color": "white",
+                    "size": "small",
+                    "position": "left"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM (2).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "snow-covered building",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 196,
+                        "x_max": 873,
+                        "y_max": 794
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "snowdrift",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 687,
+                        "x_max": 1000,
+                        "y_max": 1000
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "cloud",
+                    "confidence": 0.9,
+                    "bounding_box": {
+                        "x_min": 41,
+                        "y_min": 252,
+                        "x_max": 172,
+                        "y_max": 339
+                    },
+                    "color": "white",
+                    "size": "small",
+                    "position": "left"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM (3).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "hiking trail",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 353,
+                        "y_min": 653,
+                        "x_max": 969,
+                        "y_max": 997
+                    },
+                    "color": "brown",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "hiker",
+                    "confidence": 0.92,
+                    "bounding_box": {
+                        "x_min": 535,
+                        "y_min": 625,
+                        "x_max": 591,
+                        "y_max": 718
+                    },
+                    "color": "black",
+                    "size": "small",
+                    "position": "center"
+                },
+                {
+                    "label": "forest",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 0,
+                        "x_max": 1000,
+                        "y_max": 713
+                    },
+                    "color": "brown",
+                    "size": "large",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM (4).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "fire",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 435,
+                        "y_min": 473,
+                        "x_max": 551,
+                        "y_max": 536
+                    },
+                    "color": "orange",
+                    "size": "small",
+                    "position": "center"
+                },
+                {
+                    "label": "wood pile",
+                    "confidence": 0.94,
+                    "bounding_box": {
+                        "x_min": 301,
+                        "y_min": 707,
+                        "x_max": 834,
+                        "y_max": 998
+                    },
+                    "color": "brown",
+                    "size": "medium",
+                    "position": "center"
+                },
+                {
+                    "label": "tree",
+                    "confidence": 0.91,
+                    "bounding_box": {
+                        "x_min": 178,
+                        "y_min": 221,
+                        "x_max": 554,
+                        "y_max": 574
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM (5).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "stone arch",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 348,
+                        "x_max": 1000,
+                        "y_max": 813
+                    },
+                    "color": "brown",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "stone pathway",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 651,
+                        "x_max": 1000,
+                        "y_max": 1000
+                    },
+                    "color": "gray",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "sky",
+                    "confidence": 0.99,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 0,
+                        "x_max": 1000,
+                        "y_max": 637
+                    },
+                    "color": "blue",
+                    "size": "large",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM (6).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "tent",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 476,
+                        "y_min": 623,
+                        "x_max": 772,
+                        "y_max": 732
+                    },
+                    "color": "blue",
+                    "size": "medium",
+                    "position": "center"
+                },
+                {
+                    "label": "tent",
+                    "confidence": 0.94,
+                    "bounding_box": {
+                        "x_min": 322,
+                        "y_min": 619,
+                        "x_max": 507,
+                        "y_max": 711
+                    },
+                    "color": "white",
+                    "size": "medium",
+                    "position": "center"
+                },
+                {
+                    "label": "tree",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 1,
+                        "y_min": 0,
+                        "x_max": 574,
+                        "y_max": 767
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "left"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM (7).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "waterwheel",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 782,
+                        "y_min": 637,
+                        "x_max": 1000,
+                        "y_max": 829
+                    },
+                    "color": "brown",
+                    "size": "medium",
+                    "position": "right"
+                },
+                {
+                    "label": "waterfall",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 523,
+                        "x_max": 1000,
+                        "y_max": 711
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "tree",
+                    "confidence": 0.92,
+                    "bounding_box": {
+                        "x_min": 290,
+                        "y_min": 0,
+                        "x_max": 1000,
+                        "y_max": 540
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.37 AM.jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "temple",
+                    "confidence": 0.99,
+                    "bounding_box": {
+                        "x_min": 160,
+                        "y_min": 228,
+                        "x_max": 769,
+                        "y_max": 643
+                    },
+                    "color": "beige",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "sky",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 0,
+                        "x_max": 1000,
+                        "y_max": 435
+                    },
+                    "color": "blue",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "grass",
+                    "confidence": 0.97,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 516,
+                        "x_max": 1000,
+                        "y_max": 1000
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.38 AM (1).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "sun",
+                    "confidence": 0.99,
+                    "bounding_box": {
+                        "x_min": 452,
+                        "y_min": 313,
+                        "x_max": 517,
+                        "y_max": 334
+                    },
+                    "color": "yellow",
+                    "size": "small",
+                    "position": "center"
+                },
+                {
+                    "label": "rock formation",
+                    "confidence": 0.99,
+                    "bounding_box": {
+                        "x_min": 17,
+                        "y_min": 352,
+                        "x_max": 599,
+                        "y_max": 776
+                    },
+                    "color": "brown",
+                    "size": "large",
+                    "position": "left"
+                },
+                {
+                    "label": "rock formation",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 698,
+                        "y_min": 388,
+                        "x_max": 985,
+                        "y_max": 745
+                    },
+                    "color": "brown",
+                    "size": "medium",
+                    "position": "right"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.38 AM (2).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "sky",
+                    "confidence": 0.99,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 0,
+                        "x_max": 1000,
+                        "y_max": 494
+                    },
+                    "color": "blue",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "mountain range",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 494,
+                        "x_max": 1000,
+                        "y_max": 711
+                    },
+                    "color": "brown",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "pond",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 218,
+                        "y_min": 802,
+                        "x_max": 724,
+                        "y_max": 894
+                    },
+                    "color": "blue",
+                    "size": "medium",
+                    "position": "center"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.38 AM (3).jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "pelican",
+                    "confidence": 0.98,
+                    "bounding_box": {
+                        "x_min": 617,
+                        "y_min": 546,
+                        "x_max": 969,
+                        "y_max": 885
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "right"
+                },
+                {
+                    "label": "boat",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 0,
+                        "y_min": 517,
+                        "x_max": 651,
+                        "y_max": 1000
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "left"
+                },
+                {
+                    "label": "minaret",
+                    "confidence": 0.96,
+                    "bounding_box": {
+                        "x_min": 142,
+                        "y_min": 269,
+                        "x_max": 204,
+                        "y_max": 510
+                    },
+                    "color": "beige",
+                    "size": "medium",
+                    "position": "left"
+                }
+            ]
+        }
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-27 at 1.20.38 AM.jpeg",
+        "objects": {
+            "objects": [
+                {
+                    "label": "horse",
+                    "confidence": 0.95,
+                    "bounding_box": {
+                        "x_min": 361,
+                        "y_min": 516,
+                        "x_max": 605,
+                        "y_max": 818
+                    },
+                    "color": "white",
+                    "size": "large",
+                    "position": "center"
+                },
+                {
+                    "label": "person",
+                    "confidence": 0.92,
+                    "bounding_box": {
+                        "x_min": 461,
+                        "y_min": 364,
+                        "x_max": 634,
+                        "y_max": 651
+                    },
+                    "color": "black",
+                    "size": "medium",
+                    "position": "center"
+                },
+                {
+                    "label": "trees",
+                    "confidence": 0.9,
+                    "bounding_box": {
+                        "x_min": 260,
+                        "y_min": 133,
+                        "x_max": 969,
+                        "y_max": 725
+                    },
+                    "color": "green",
+                    "size": "large",
+                    "position": "center"
+                }
+            ]
+        }
+    }
+]
