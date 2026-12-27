@@ -1,0 +1,22 @@
+Analyze this Lebanese tourism image.
+
+Identify exactly 3 distinct visible objects.
+
+For each object provide:
+- label
+- confidence score between 0 and 1
+- bounding_box coordinates from 0 to 1000
+- color
+- size: small, medium, or large
+- position: left, center, or right
+
+Bounding box format:
+x_min, y_min, x_max, y_max.
+
+Coordinates must represent the actual object's location
+within the image, normalized to a 0-1000 scale.
+
+Do not invent objects or attributes.
+Only describe clearly visible objects.
+
+Return valid JSON only.

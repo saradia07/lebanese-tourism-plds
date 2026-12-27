@@ -1,0 +1,7 @@
+filename,object_label,label_correct,bbox_correct,notes
+WhatsApp Image 2026-12-27 at 1.20.35 AM.jpeg,house,yes,yes,Visible house
+WhatsApp Image 2026-12-27 at 1.20.35 AM.jpeg,mountain,yes,review,Bounding box is wide
+WhatsApp Image 2026-12-27 at 1.20.35 AM.jpeg,cobblestone pathway,yes,review,Bounding box includes extra area
+WhatsApp Image 2026-12-27 at 1.20.36 AM (2).jpeg,cable car,yes,yes,Visible cable car
+WhatsApp Image 2026-12-27 at 1.20.37 AM (4).jpeg,fire,yes,review,Check bounding box
+WhatsApp Image 2026-12-27 at 1.20.38 AM (3).jpeg,pelican,review,review,Needs visual confirmation
