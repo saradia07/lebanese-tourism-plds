@@ -1,0 +1,17 @@
+Transcribe the provided audio accurately and verbatim.
+
+Instructions:
+1. Preserve the original Lebanese Arabic dialect.
+2. Use Arabic script for Arabic speech.
+3. Preserve English and French words in their original languages.
+4. Do not translate, summarize or correct the speaker's grammar.
+5. Do not invent missing or unclear words.
+6. Mark unintelligible speech as [غير واضح].
+7. Identify the predominant spoken language.
+8. Return only valid JSON.
+
+Required output format:
+{
+    "detected_language": "Lebanese Arabic",
+    "transcript": "Complete transcription here"
+}
