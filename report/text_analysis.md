@@ -233,3 +233,5 @@ The minimum cleaned dataset requirement remains to be clarified.
 ![Entity Distribution](../outputs/text/entity_distribution.png)
 
 AI assistance was used for coding, data review and documentation.
+
+The final dataset retains all 337 selected text comments, including discussions of other countries. Therefore, the results should not be interpreted exclusively as opinions about tourism within Lebanon.
