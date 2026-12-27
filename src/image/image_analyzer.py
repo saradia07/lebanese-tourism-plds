@@ -8,12 +8,10 @@ from .detected_object import (
     create_object_instance
 )
 
-
 ROOT = Path(__file__).resolve().parents[2]
 
 IMAGE_DIR = ROOT / "data" / "images" / "filtered"
 OUTPUT_DIR = ROOT / "outputs"
-
 PROMPT_FILE = ROOT / "prompts" / "image_analysis_prompt.txt"
 
 
@@ -29,27 +27,27 @@ class ImageAnalyzer:
 
     def analyze_one(self, image_path):
 
-    result = self.llm.analyze_image(
-        path=str(image_path),
-        prompt=self.prompt,
-        schema=ImageAnalysisResult
-    )
+        result = self.llm.analyze_image(
+            path=str(image_path),
+            prompt=self.prompt,
+            schema=ImageAnalysisResult
+        )
 
-    objects = [
-        create_object_instance(item)
-        for item in result["objects"]
-    ]
-
-    return {
-        "objects": [
-            obj.to_dict()
-            for obj in objects
+        objects = [
+            create_object_instance(item)
+            for item in result["objects"]
         ]
-    }
+
+        return {
+            "objects": [
+                obj.to_dict()
+                for obj in objects
+            ]
+        }
 
     def analyze_all(self):
 
-        OUTPUT_DIR.mkdir(exist_ok=True)
+        OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
         results = []
 
@@ -114,25 +112,6 @@ class ImageAnalyzer:
 
 
 if __name__ == "__main__":
-    analyzer = ImageAnalyzer()
 
-    image_path = IMAGE_DIR / "WhatsApp Image 2026-12-27 at 1.20.35 AM.jpeg"
-
-    result = analyzer.analyze_one(image_path)
-
-    output_file = OUTPUT_DIR / "image_objects.json"
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-
-    output_file.write_text(
-        json.dumps(
-            [{
-                "filename": image_path.name,
-                "objects": result
-            }],
-            ensure_ascii=False,
-            indent=4
-        ),
-        encoding="utf-8"
-    )
-
-    print(f"Results saved to: {output_file}")
+    print("ImageAnalyzer module loaded successfully.")
+    print("Use run_image_analysis.py to process all images.")
