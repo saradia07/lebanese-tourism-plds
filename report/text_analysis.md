@@ -209,3 +209,27 @@ These findings demonstrate the potential of LLM-based
 sentiment analysis for multilingual social media
 content while highlighting the need for independent
 validation and improved contextual understanding.
+## Updated Text-Only Analysis
+
+After excluding emoji-only and placeholder-only comments, 337 comments remained.
+
+- Positive: 261 (77.45%)
+- Neutral: 49 (14.54%)
+- Negative: 27 (8.01%)
+- Average estimated confidence: 93.6%
+- PER: 8 mentions
+- LOC: 82 mentions
+- ORG: 17 mentions
+- Total entity mentions: 107
+
+The shared Gemini module was integrated successfully. NER used temperature 0, JSON validation and incremental saving. Three failed validation attempts were resolved through prompt refinement.
+
+Confidence scores are model estimates, not measured accuracy. The earlier evaluation used AI-assisted, human-reviewed reference labels on the original dataset.
+
+The minimum cleaned dataset requirement remains to be clarified.
+
+![Sentiment Pie](../outputs/text/final_sentiment_pie.png)
+![Sentiment Bar](../outputs/text/final_sentiment_bar.png)
+![Entity Distribution](../outputs/text/entity_distribution.png)
+
+AI assistance was used for coding, data review and documentation.

@@ -1,16 +1,8 @@
-import os
 import json
 import time
 import pandas as pd
 from pathlib import Path
-from dotenv import load_dotenv
-from google import genai
-
-load_dotenv()
-
-client = genai.Client(
-    api_key=os.getenv("GEMINI_API_KEY")
-)
+from src.llm.gemini_client import generate_response
 
 output = Path(
     "data/processed/comments_with_sentiment.csv"
@@ -47,8 +39,7 @@ for start in range(0, len(pending), batch_size):
     comments = batch[["id", "text"]].to_dict("records")
 
     try:
-        response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
+        response = generate_response(
             contents=prompt + json.dumps(
                 comments, ensure_ascii=False
             ),
@@ -57,7 +48,7 @@ for start in range(0, len(pending), batch_size):
             }
         )
 
-        results = json.loads(response.text)
+        results = json.loads(response)
 
         labels = {
             int(r["id"]): r["sentiment"].strip().title()
