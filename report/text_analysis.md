@@ -235,3 +235,5 @@ The minimum cleaned dataset requirement remains to be clarified.
 AI assistance was used for coding, data review and documentation.
 
 The final dataset retains all 337 selected text comments, including discussions of other countries. Therefore, the results should not be interpreted exclusively as opinions about tourism within Lebanon.
+
+The submission dataset includes anonymized comment IDs, text, collection dates generalized to day-level, and anonymized collection-run groups. Original post IDs and like counts were not retained. Two potential private-name mentions were masked without changing sentiment labels or entity-category counts.

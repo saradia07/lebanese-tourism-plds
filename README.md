@@ -95,3 +95,6 @@ GEMINI_API_KEY=your_api_key_here
 
 ## Notes
 AI-generated detections may contain errors. Results should be interpreted with awareness of model limitations.
+
+## AI Assistance
+AI assistance was used in the text analysis component for coding, debugging, data review, evaluation-label assistance and documentation.
