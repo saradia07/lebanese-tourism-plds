@@ -1,0 +1,8 @@
+apify-client
+python-dotenv
+google-genai
+pandas
+requests
+imageio-ffmpeg
+pydantic
+matplotlib
