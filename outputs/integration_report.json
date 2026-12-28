@@ -1,0 +1,33 @@
+{
+    "text_analysis": {
+        "member": "Hala Serhan",
+        "comments": 337,
+        "results": 337,
+        "status": "Passed"
+    },
+    "image_analysis": {
+        "member": "Celine Kalot",
+        "images": 18,
+        "objects_detected": 54,
+        "status": "Passed"
+    },
+    "speech_analysis": {
+        "member": "Sara Dia",
+        "transcripts": 5,
+        "total_duration_s": 318.26,
+        "local_audio_files": 5,
+        "status": "Passed"
+    },
+    "bonus_analysis": {
+        "member": "Sara Dia",
+        "analyzed_transcripts": 5,
+        "status": "Passed"
+    },
+    "saved_results_validation": "Passed",
+    "live_component_tests": {
+        "text_sentiment": "Passed",
+        "text_ner": "Passed",
+        "image_analysis": "Passed",
+        "speech_analysis": "Passed"
+    }
+}
