@@ -6,3 +6,5 @@ requests
 imageio-ffmpeg
 pydantic
 matplotlib
+streamlit
+plotly
